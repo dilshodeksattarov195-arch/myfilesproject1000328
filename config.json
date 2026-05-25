@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorfncrypt",
+        "uuid": 1757424,
+        "checksum": "whme91"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
